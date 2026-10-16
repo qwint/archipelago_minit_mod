@@ -1,0 +1,25 @@
+gml_GlobalScript_scrSave:
+  - type: findappend
+    find: |-
+      var list_ach = ds_list_create();
+    code: |-
+      var list_ap_item = ds_list_create();
+      var list_ap_hpup = ds_list_create();
+      var list_ap_coin = ds_list_create();
+      var list_ap_tent = ds_list_create();
+  - type: findappend
+    find: |-
+      ds_list_add(list_ach, real_legacy(ach_have[i]));
+    code: |-
+      ds_list_add(list_ap_item, real_legacy(item_sent[i]));
+      ds_list_add(list_ap_hpup, real_legacy(heart_sent[i]));
+      ds_list_add(list_ap_coin, real_legacy(coin_sent[i]));
+      ds_list_add(list_ap_tent, real_legacy(tentacle_sent[i]));
+  - type: findappend
+    find: |-
+      ds_map_add_list(gamedatamap, "ach", list_ach);
+    code: |-
+      ds_map_add_list(gamedatamap, "apItem", list_ap_item);
+      ds_map_add_list(gamedatamap, "apHp", list_ap_hpup);
+      ds_map_add_list(gamedatamap, "apCoin", list_ap_coin);
+      ds_map_add_list(gamedatamap, "apTent", list_ap_tent);

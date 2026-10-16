@@ -1,0 +1,4 @@
+gml_Object_Toilet_Collision_Player:
+  - type: findappend
+    find: scrGotoCredits();
+    code: sendHttp("Goal", "toilet");

@@ -1,0 +1,15 @@
+alarm[0] = 120;
+audio_stop_sound(34);
+scrMusicPause();
+ang = random(360);
+wide = 72;
+intro = 0;
+widescreen = 0;
+snd_play(30);
+blink = 1;
+ready = 0;
+item = "";
+player = "";
+code = -1;
+send = -1;
+GameCont.endstop = 1;

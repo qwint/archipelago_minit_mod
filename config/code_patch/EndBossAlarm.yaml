@@ -1,0 +1,16 @@
+gml_Object_EndBoss_Alarm_0:
+  - type: findreplace
+    find: |-
+      if (UberCont.speedrunmode == 1)
+      {
+          scrGotoCredits();
+          snd_play(530);
+      }
+      else
+      {
+          room_goto(rom12_7);
+      }
+    code: |-
+      scrGotoCredits();
+      sendHttp("Goal", "boss");
+      snd_play(530);

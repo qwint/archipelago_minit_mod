@@ -1,0 +1,3 @@
+gml_RoomCC_hom10_10_0_Create:
+  - type: append
+    code: coinId = 1;

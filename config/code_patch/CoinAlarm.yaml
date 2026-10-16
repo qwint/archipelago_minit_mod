@@ -1,0 +1,4 @@
+gml_Object_Coin_Alarm_0:
+  - type: findreplace
+    find: UberCont.coin_got
+    code: UberCont.coin_sent

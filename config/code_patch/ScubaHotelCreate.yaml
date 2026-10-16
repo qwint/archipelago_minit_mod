@@ -1,0 +1,6 @@
+gml_Object_ScubaHotel_Create_0:
+  - type: findreplace
+    find: |-
+      if (UberCont.item_got[4] == 0 && UberCont.demo == 0)
+    code: |-
+      if (UberCont.item_sent[4] == 0 && UberCont.demo == 0)

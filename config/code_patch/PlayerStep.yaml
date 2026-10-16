@@ -1,0 +1,6 @@
+gml_Object_Player_Step_0:
+  - type: findreplace
+    find: |-
+      if (!instance_exists(ItemGot) && !instance_exists(SwordBreak) && UberCont.item_got[1] == 1 && room != romBoss)
+    code: |-
+      if (!instance_exists(ItemGot) && !instance_exists(SwordBreak) && room != romBoss)

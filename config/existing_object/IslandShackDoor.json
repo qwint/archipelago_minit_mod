@@ -1,0 +1,11 @@
+{
+  "Sprite": "sprLockedDoor",
+  "Parent": "Wall",
+  "TextureMaskID": null,
+  "CollisionShape": "Circle",
+  "IsVisible": true,
+  "IsSolid": true,
+  "IsPersistent": false,
+  "UsesPhysics": false,
+  "IsSensor": false
+}

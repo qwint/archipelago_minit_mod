@@ -1,0 +1,33 @@
+gml_GlobalScript_scrLoadGameData:
+  - type: findappend
+    find: |-
+      ach = ds_list_create();
+    code: |-
+      apItem = ds_list_create();
+      apHp = ds_list_create();
+      apCoin = ds_list_create();
+      apTent = ds_list_create();
+  - type: findappend
+    find: |-
+      ds_list_copy(ach, ds_map_find_value(ds_map_find_value(gamedataslots, "slot" + string(currentSlot)), "ach"));
+    code: |-
+      apEnabled = scrLoadGameDataLine("apEnabled");
+      if (apEnabled == "true")
+      {
+          ds_list_copy(apItem, ds_map_find_value(ds_map_find_value(gamedataslots, "slot" + string(currentSlot)), "apItem"));
+          ds_list_copy(apHp, ds_map_find_value(ds_map_find_value(gamedataslots, "slot" + string(currentSlot)), "apHp"));
+          ds_list_copy(apCoin, ds_map_find_value(ds_map_find_value(gamedataslots, "slot" + string(currentSlot)), "apCoin"));
+          ds_list_copy(apTent, ds_map_find_value(ds_map_find_value(gamedataslots, "slot" + string(currentSlot)), "apTent"));
+          for (var i = 0; i < 30; i += 1)
+          {
+              item_sent[i] = ds_list_find_value(apItem, i);
+              heart_sent[i] = ds_list_find_value(apHp, i);
+              coin_sent[i] = ds_list_find_value(apCoin, i);
+              tentacle_sent[i] = ds_list_find_value(apTent, i);
+          }
+      }
+      ds_list_destroy(apItem);
+      ds_list_destroy(apHp);
+      ds_list_destroy(apCoin);
+      ds_list_destroy(apTent);
+

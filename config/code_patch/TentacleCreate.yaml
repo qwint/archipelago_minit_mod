@@ -1,0 +1,4 @@
+gml_Object_Tentacle_Create_0:
+  - type: append
+    code: |-
+      type = 5;

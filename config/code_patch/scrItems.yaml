@@ -1,0 +1,10 @@
+gml_GlobalScript_scrItems:
+  - type: findappend
+    find: |-
+      tent_got[i] = 0;
+    code: |-
+      item_sent[i] = 0;
+      coin_sent[i] = 0;
+      heart_sent[i] = 0;
+      tentacle_sent[i] = 0;
+

@@ -1,0 +1,12 @@
+gml_Object_UberCont_Create_0:
+  - type: findreplace
+    find: |-
+      savename = "minit_v1.sav";
+    code: |-
+      swordsF = 0;
+      swordsR = 0;
+      deathlink = 1;
+      deathPolling = 0;
+      entrances = ds_map_create();
+      savename = "minit_ap.sav";
+      entranceRandomized = "unknown";

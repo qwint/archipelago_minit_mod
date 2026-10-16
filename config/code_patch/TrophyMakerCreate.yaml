@@ -1,0 +1,4 @@
+gml_Object_TrophyMaker_Create_0:
+  - type: findreplace
+    find: UberCont.item_got
+    code: UberCont.item_sent

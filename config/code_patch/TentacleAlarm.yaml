@@ -1,0 +1,6 @@
+gml_Object_Tentacle_Alarm_0:
+  - type: findreplace
+    find: |-
+      if (UberCont.tent_got[num] == 1)
+    code: |-
+      if (UberCont.tentacle_sent[num] == 1)

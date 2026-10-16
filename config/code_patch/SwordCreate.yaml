@@ -1,0 +1,9 @@
+gml_Object_Sword_Create_0:
+  - type: findprepend
+    find: |-
+      else if (UberCont.item_got[15] == 1)
+    code: |-
+      else if (UberCont.item_got[1] == 1)
+      {
+          sprite_index = sprSwordAttack;
+      }

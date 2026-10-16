@@ -1,0 +1,11 @@
+gml_Object_Player_Destroy_0:
+  - type: append
+    code: |-
+      if (!deathlinked)
+      {
+          sendHttp("Death");
+      }
+      else
+      {
+          sendHttp("DeathPoll");
+      }

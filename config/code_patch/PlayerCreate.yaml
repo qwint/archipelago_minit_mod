@@ -1,0 +1,20 @@
+gml_Object_Player_Create_0:
+  - type: findreplacetrim
+    find: |-
+      for (var i = 0; i < 16; i += 1)
+          my_health += UberCont.hpup_got[i];
+    code: |-
+      my_health += UberCont.hpups;
+  - type: findreplace
+    find: if (UberCont.item_got[1] == 1)
+    code: if (UberCont.item_got[15] == 1 || UberCont.item_got[1] == 1 || UberCont.item_got[13] == 1)
+  - type: append
+    code: |-
+      UberCont.item_got[0] = 1;
+      GameCont.time = 3600;
+      deathlinked = 0;
+      if (UberCont.deathlink && !UberCont.deathPolling)
+      {
+          sendHttp("Deathpoll");
+      }
+      sendHttp("Item");

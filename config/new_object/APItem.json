@@ -1,0 +1,11 @@
+{
+  "Sprite": "sprAPItem",
+  "Parent": null,
+  "TextureMaskID": "mskCoin",
+  "CollisionShape": "Circle",
+  "IsVisible": true,
+  "IsSolid": false,
+  "IsPersistent": false,
+  "UsesPhysics": false,
+  "IsSensor": false
+}

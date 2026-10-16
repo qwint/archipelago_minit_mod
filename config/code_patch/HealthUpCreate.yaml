@@ -1,0 +1,4 @@
+gml_Object_HealthUp_Create_0:
+  - type: append
+    code: |-
+      type = 1;

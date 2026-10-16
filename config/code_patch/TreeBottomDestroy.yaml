@@ -1,0 +1,6 @@
+gml_Object_TreeBottom_Destroy_0:
+  - type: findreplace
+    find: |-
+      if (sprite_index == sprTree2Top && UberCont.item_got[10] == 0)
+    code: |-
+      if (sprite_index == sprTree2Top && UberCont.item_sent[10] == 0)

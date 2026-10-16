@@ -1,0 +1,4 @@
+gml_Object_GrowPlant_Create_0:
+  - type: findreplace
+    find: UberCont.hpup_got
+    code: UberCont.heart_sent
