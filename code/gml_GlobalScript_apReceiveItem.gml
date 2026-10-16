@@ -1,10 +1,5 @@
-function apReceiveItem()
+function apReceiveItem(type, item = -1)
 {
-    type = argument0;
-    if (variable_instance_exists(id, "argument1"))
-    {
-        item = argument1;
-    }
     if (type == 0)
     {
         if (item != 19)
