@@ -8,6 +8,9 @@ gml_Object_Player_Create_0:
   - type: findreplace
     find: if (UberCont.item_got[1] == 1)
     code: if (UberCont.item_got[15] == 1 || UberCont.item_got[1] == 1 || UberCont.item_got[13] == 1)
+  - type: findreplace
+    find: UberCont.quest_smith == 1
+    code: UberCont.quest_smith == 99
   - type: append
     code: |-
       UberCont.item_got[0] = 1;
