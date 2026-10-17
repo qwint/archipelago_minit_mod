@@ -55,15 +55,15 @@ if (widescreen == 40)
     draw_set_valign(fa_top);
     if (player == -1)
     {
-        draw_text_outline(view_xview + (view_wview / 2), (view_yview + view_hview) - 32, "You found an AP Item!");
+        draw_text_outline_scaled(view_xview + (view_wview / 2), (view_yview + view_hview) - 32, "You found an AP Item!");
     }
     else if (code != -1)
     {
-        draw_text_outline(view_xview + (view_wview / 2), (view_yview + view_hview) - 32, "You found your " + item);
+        draw_text_outline_scaled(view_xview + (view_wview / 2), (view_yview + view_hview) - 32, "You found your " + item);
     }
     else
     {
-        draw_text_outline(view_xview + (view_wview / 2), (view_yview + view_hview) - 32, "You gave " + item + " to " + player);
+        draw_text_outline_scaled(view_xview + (view_wview / 2), (view_yview + view_hview) - 32, "You gave " + item + " to " + player);
     }
 }
 if (widescreen < 40)
