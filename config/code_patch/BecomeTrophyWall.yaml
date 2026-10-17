@@ -1,0 +1,3 @@
+gml_Object_BecomeTrophyWall_Step_0:
+  - type: prepend
+    code: exit;
