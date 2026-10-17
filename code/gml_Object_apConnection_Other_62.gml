@@ -73,7 +73,7 @@ if (ds_map_find_value(async_load, "id") == global.post)
             if (string_pos("Code", r_str) > 0)
             {
                 code = ds_map_find_value(decode, "Code");
-                with (instance_create(Player.x - 8, Player.y - 24, fanfare))
+                with (instance_create_depth(Player.x - 8, Player.y - 24, -1101, fanfare))
                 {
                     player = other.player;
                     item = other.item;
@@ -83,7 +83,7 @@ if (ds_map_find_value(async_load, "id") == global.post)
             }
             else
             {
-                with (instance_create(Player.x - 8, Player.y - 24, fanfare))
+                with (instance_create_depth(Player.x - 8, Player.y - 24, -1101, fanfare))
                 {
                     player = other.player;
                     item = other.item;
@@ -94,7 +94,7 @@ if (ds_map_find_value(async_load, "id") == global.post)
         }
         else if (string_pos("Location", r_str) > 0)
         {
-            with (instance_create(Player.x - 8, Player.y - 24, fanfare))
+            with (instance_create_depth(Player.x - 8, Player.y - 24, -1101, fanfare))
             {
                 player = -1;
                 item = -1;
