@@ -49,7 +49,7 @@ function apReceiveItem(type, item = -1)
         }
         if (item == 4)
         {
-            with (22)
+            with (WaterWall)
             {
                 instance_destroy();
             }
@@ -64,7 +64,7 @@ function apReceiveItem(type, item = -1)
             Player.my_health += 1;
         }
         UberCont.hpups += 1;
-        with (553)
+        with (GrowPlant)
         {
             image_index = 3;
         }

@@ -1,9 +1,9 @@
-with (455)
+with (enemy)
 {
     x = xprevious;
     y = yprevious;
 }
-with (0)
+with (Player)
 {
     spr = spr_attack;
     anm = 1;
@@ -18,16 +18,16 @@ if (ready == 1 && key_release(UberCont.key_attk))
 {
     scrBlackFade();
     instance_destroy();
-    with (0)
+    with (Player)
     {
         can_shoot = 1;
     }
     GameCont.shake += 4;
-    with (197)
+    with (SwordBreakPart)
     {
         instance_destroy();
     }
-    if (!instance_exists(424))
+    if (!instance_exists(EndBoss))
     {
         scrMusicContinueFade(1000);
     }

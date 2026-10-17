@@ -9,7 +9,7 @@ function sendHttp()
             break;
         case "Location":
             ap_show_debug_message("Location found!");
-            if (instance_exists("argument1"))
+            if (argument1 != undefined)
             {
                 items = string(ds_list_find_value(argument1, 0));
                 size = ds_list_size(argument1);
@@ -17,8 +17,8 @@ function sendHttp()
                 {
                     items = "," + string(ds_list_find_value(argument1, i));
                 }
-                ap_show_debug_message("sending " + ("{'Locations':[" + items + "]}"));
-                global.post = http_post_string(global.serverUrl + "/Locations", "{'Locations':[" + items + "]}");
+                ap_show_debug_message("sending " + ("{\"Locations\":[" + items + "]}"));
+                global.post = http_post_string(global.serverUrl + "/Locations", "{\"Locations\":[" + items + "]}");
             }
             else
             {

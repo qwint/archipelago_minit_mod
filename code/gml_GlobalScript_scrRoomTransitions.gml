@@ -30,11 +30,11 @@ function scrRoomTransitions()
                 exit;
             }
             x -= (room_width - 8);
-            with (458)
+            with (Shark)
             {
                 x -= (room_width - 8);
             }
-            with (2)
+            with (SwordThrow)
             {
                 x -= (room_width - 8);
             }
@@ -44,11 +44,11 @@ function scrRoomTransitions()
         if (x < 0)
         {
             x += (room_width - 8);
-            with (458)
+            with (Shark)
             {
                 x += (room_width - 8);
             }
-            with (2)
+            with (SwordThrow)
             {
                 x += (room_width - 8);
             }
@@ -58,15 +58,15 @@ function scrRoomTransitions()
         if (y > room_height)
         {
             y -= (room_height - 8);
-            with (458)
+            with (Shark)
             {
                 y -= (room_height - 8);
             }
-            with (2)
+            with (SwordThrow)
             {
                 y -= (room_height - 8);
             }
-            with (568)
+            with (BoatThirstyPlayer)
             {
                 y -= (room_height - 8);
             }
@@ -76,11 +76,11 @@ function scrRoomTransitions()
         if (y < 0)
         {
             y += (room_height - 8);
-            with (458)
+            with (Shark)
             {
                 y += (room_height - 8);
             }
-            with (2)
+            with (SwordThrow)
             {
                 y += (room_height - 8);
             }
