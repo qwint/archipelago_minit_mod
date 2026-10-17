@@ -1,0 +1,4 @@
+gml_GlobalScript_scrGotoRoom:
+  - type: findreplace
+    find: UberCont.item_got
+    code: UberCont.item_sent
