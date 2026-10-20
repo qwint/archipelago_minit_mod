@@ -1,7 +1,8 @@
 gml_Object_PlayerDead_Create_0:
   - type: append
-    code: |
+    code: |-
       if (UberCont.entranceRandomized == "randomized")
+      {
         if (UberCont.startx == 10 && UberCont.starty == 10)
         {
             UberCont.quest_templed1 = 1;
