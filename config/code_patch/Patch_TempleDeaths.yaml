@@ -1,0 +1,21 @@
+gml_Object_PlayerDead_Create_0:
+  - type: append
+    code: |
+      if (UberCont.entranceRandomized == "randomized")
+        if (UberCont.startx == 10 && UberCont.starty == 10)
+        {
+            UberCont.quest_templed1 = 1;
+        }
+        if (UberCont.startx == 13 && UberCont.starty == 9)
+        {
+            UberCont.quest_templed2 = 1;
+        }
+        if (UberCont.startx == 9 && UberCont.starty == 6)
+        {
+            UberCont.quest_templed3 = 1;
+        }
+        if (UberCont.startx == 8 && UberCont.starty == 15)
+        {
+            UberCont.quest_templed4 = 1;
+        }
+      }

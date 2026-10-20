@@ -1,0 +1,4 @@
+gml_Object_Box_Create_0:
+  - type: findreplace
+    find: if (num == other.id && rom == room)
+    code: if (num == other.id && rom == room && rom != rom8_7)
