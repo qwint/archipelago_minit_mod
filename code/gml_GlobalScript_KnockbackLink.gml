@@ -1,0 +1,13 @@
+function KnockbackLink(angle, distance)
+{
+    var _xx = lengthdir_x(distance, angle);
+    var _yy = lengthdir_y(distance, angle);
+}
+
+function KnockbackPlayer(_xx, _yy)
+{
+    with (Player)
+    {
+        motion_set(point_direction(0, 0, _xx, _yy), distance_to_point(0, 0, _xx, _yy) * 5);
+    }
+}

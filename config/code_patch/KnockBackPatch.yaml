@@ -1,0 +1,85 @@
+gml_Object_SwordSpikeFake_Collision_Player:
+  - type: findappend
+    find: motion_add(point_direction(other.x, other.y, x, y), 5);
+    code: KnockbackLink(point_direction(other.x, other.y, x, y), 5);
+gml_Object_SwordSpike_Collision_Player:
+  - type: findappend
+    find: motion_add(point_direction(other.x, other.y, x, y), 5);
+    code: KnockbackLink(point_direction(other.x, other.y, x, y), 5);
+gml_Object_RotSwordClockwise_Collision_Player:
+  - type: findappend
+    find: motion_add(point_direction(other.x, other.y, x, y), 5);
+    code: KnockbackLink(point_direction(other.x, other.y, x, y), 5);
+gml_Object_SwordSpikeTimed_Collision_Player:
+  - type: findappend
+    find: motion_add(point_direction(other.x, other.y, x, y), 5);
+    code: KnockbackLink(point_direction(other.x, other.y, x, y), 5);
+gml_Object_Explosion_Collision_Player:
+  - type: findappend
+    find: motion_add(point_direction(other.x, other.y, x, y), 5);
+    code: KnockbackLink(point_direction(other.x, other.y, x, y), 5);
+gml_Object_Boss_Collision_Player:
+  - type: findappend
+    find: motion_add(point_direction(other.x, other.y, x, y), 5);
+    code: KnockbackLink(point_direction(other.x, other.y, x, y), 5);
+gml_Object_BossPart1_Collision_Player:
+  - type: findappend
+    find: motion_add(point_direction(other.x, other.y, x, y), 5);
+    code: KnockbackLink(point_direction(other.x, other.y, x, y), 5);
+gml_Object_BossPart2_Collision_Player:
+  - type: findappend
+    find: motion_add(point_direction(other.x, other.y, x, y), 5);
+    code: KnockbackLink(point_direction(other.x, other.y, x, y), 5);
+gml_Object_BossPart3_Collision_Player:
+  - type: findappend
+    find: motion_add(point_direction(other.x, other.y, x, y), 5);
+    code: KnockbackLink(point_direction(other.x, other.y, x, y), 5);
+gml_Object_BossPartOLD_Collision_Player:
+  - type: findappend
+    find: motion_add(point_direction(other.x, other.y, x, y), 5);
+    code: KnockbackLink(point_direction(other.x, other.y, x, y), 5);
+gml_Object_Crab_Collision_Player:
+  - type: findappend
+    find: motion_add(point_direction(other.x, other.y, x, y), 5);
+    code: KnockbackLink(point_direction(other.x, other.y, x, y), 5);
+gml_Object_SkeletonBandit_Collision_Player:
+  - type: findappend
+    find: motion_add(point_direction(other.x, other.y, x, y), 5);
+    code: KnockbackLink(point_direction(other.x, other.y, x, y), 5);
+gml_Object_Scorpion_Collision_Player:
+  - type: findappend
+    find: motion_add(point_direction(other.x, other.y, x, y), 5);
+    code: KnockbackLink(point_direction(other.x, other.y, x, y), 5);
+gml_Object_ScorpionPlus_Collision_Player:
+  - type: findappend
+    find: motion_add(point_direction(other.x, other.y, x, y), 5);
+    code: KnockbackLink(point_direction(other.x, other.y, x, y), 5);
+gml_Object_Bat_Collision_Player:
+  - type: findappend
+    find: motion_add(point_direction(other.x, other.y, x, y), 5);
+    code: KnockbackLink(point_direction(other.x, other.y, x, y), 5);
+gml_Object_BigBat_Collision_Player:
+  - type: findappend
+    find: motion_add(point_direction(other.x, other.y, x, y), 5);
+    code: KnockbackLink(point_direction(other.x, other.y, x, y), 5);
+gml_Object_Snake_Collision_Player:
+  - type: findappend
+    find: motion_add(point_direction(other.x, other.y, x, y), 5);
+    code: KnockbackLink(point_direction(other.x, other.y, x, y), 5);
+gml_Object_Tentacle_Collision_Player:
+  - type: findappend
+    find: motion_add(point_direction(other.x, other.y, x, y), 5);
+    code: KnockbackLink(point_direction(other.x, other.y, x, y), 5);
+gml_Object_DisplayTentacle_Collision_Player:
+  - type: findappend
+    find: motion_add(point_direction(other.x, other.y, x, y), 5);
+    code: KnockbackLink(point_direction(other.x, other.y, x, y), 5);
+gml_Object_OasisBoss_Collision_Player:
+  - type: findappend
+    find: motion_add(point_direction(other.x, other.y, x, y), 5);
+    code: KnockbackLink(point_direction(other.x, other.y, x, y), 5);
+gml_Object_CampFire_Collision_Player:
+  - type: findappend
+    find: motion_add(point_direction(other.x, other.y, x, y), 5);
+    code: KnockbackLink(point_direction(other.x, other.y, x, y), 5);
+
