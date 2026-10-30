@@ -1,7 +1,6 @@
 gml_Object_GameCont_Create_0:
   - type: append
     code: |-
-      global.serverUrl = "http://localhost:11311";
       if (UberCont.entranceRandomized == "unknown")
       {
           sendHttp("ErConnections");

@@ -8,6 +8,7 @@ function KnockbackPlayer(_xx, _yy)
 {
     with (Player)
     {
+        Player.hurt = 60
         motion_set(point_direction(0, 0, _xx, _yy), distance_to_point(0, 0, _xx, _yy) * 5);
     }
 }
