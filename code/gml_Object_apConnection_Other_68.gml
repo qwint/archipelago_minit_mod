@@ -21,6 +21,7 @@ if (ds_map_find_value(async_load, "id") == UberCont.socket_id)
                 UberCont.coins = data.Coins;
                 UberCont.showcoins = 480;
             }
+            UberCont.hpups = data.Hearts;
             if (instance_exists(Player))
             {
                 Player.maxhealth = data.Hearts + 2;
