@@ -114,7 +114,10 @@ if (ds_map_find_value(async_load, "id") == UberCont.socket_id)
                 UberCont.entranceRandomized = "randomized";
             }
         }
-
+        if (data.type == "knockback")
+        {
+            KnockbackPlayer(data.x, data.y)
+        }
         // clean up object
         //detete(data);
     }
