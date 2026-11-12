@@ -4,3 +4,10 @@ gml_Object_Player_Step_0:
       if (!instance_exists(ItemGot) && !instance_exists(SwordBreak) && UberCont.item_got[1] == 1 && room != romBoss)
     code: |-
       if (!instance_exists(ItemGot) && !instance_exists(SwordBreak) && room != romBoss)
+  - type: findreplacetrim
+    find: |-
+      speed = 1.5 + (running * 0.5);
+    code: |-
+      if (hurt < 59) {
+        speed = 1.5 + (running * 0.5);
+      }
