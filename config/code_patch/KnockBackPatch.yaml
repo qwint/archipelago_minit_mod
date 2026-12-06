@@ -82,4 +82,62 @@ gml_Object_CampFire_Collision_Player:
   - type: findappend
     find: motion_add(point_direction(other.x, other.y, x, y), 5);
     code: KnockbackLink(point_direction(other.x, other.y, x, y), 5);
-
+gml_Object_Grinder_Collision_Player:
+  - type: findappend
+    find: motion_add(270, 4);
+    code: KnockbackLink(270, 4);
+gml_Object_Bull_Collision_Player:
+  - type: findappendtrim
+    find: |-
+        motion_add(point_direction(other.x, other.y, x, y), 3);
+        motion_add(other.direction, 5);
+    code: |-
+        KnockbackLink(point_direction(other.x, other.y, x, y), 3);
+        KnockbackLink(other.direction, 5);
+  - type: findappend
+    find: motion_add(point_direction(other.x, other.y, x, y), 1);
+    code: KnockbackLink(point_direction(other.x, other.y, x, y), 1);
+gml_Object_Shark_Collision_Player:
+  - type: findappend
+    find: motion_add(other.direction, 5);
+    code: KnockbackLink(other.direction, 5);
+gml_Object_EyepatchShank_Collision_Player:
+  - type: findappend
+    find: motion_add(other.image_angle, 5);
+    code: KnockbackLink(other.image_angle, 5);
+gml_Object_Part1Stab_Collision_Player:
+  - type: findappend
+    find: motion_add(other.image_angle, 5);
+    code: KnockbackLink(other.image_angle, 5);
+gml_Object_Part2Stab_Collision_Player:
+  - type: findappend
+    find: motion_add(other.image_angle, 5);
+    code: KnockbackLink(other.image_angle, 5);
+gml_Object_OasisBossSword_Collision_Player:
+  - type: findappend
+    find: motion_add(other.image_angle, 5);
+    code: KnockbackLink(other.image_angle, 5);
+gml_Object_FinalSword_Collision_Player:
+  - type: findappend
+    find: motion_add(other.image_angle, 5);
+    code: KnockbackLink(other.image_angle, 5);
+gml_Object_Arrow_Collision_Player:
+  - type: findappend
+    find: motion_add(other.image_angle, 5);
+    code: KnockbackLink(other.image_angle, 5);
+gml_Object_Echo_Collision_Player:
+  - type: findappend
+    find: motion_add(other.image_angle, 5);
+    code: KnockbackLink(other.image_angle, 5);
+gml_Object_Player_Collision_Cactus:
+  - type: findappend
+    find: motion_add(point_direction(other.x, other.y, x, y), 5);
+    code: KnockbackLink(point_direction(other.x, other.y, x, y), 5);
+gml_Object_Player_Collision_SwordWall:
+  - type: findappend
+    find: hurt = 60;
+    code: KnockbackLink(point_direction(other.x + 8, other.y + 8, x, y), 2);
+gml_Object_Player_Collision_Flame:
+  - type: findappend
+    find: hurt = 60;
+    code: KnockbackLink(point_direction(other.x, other.y, x, y), 2);
