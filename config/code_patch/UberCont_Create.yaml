@@ -10,3 +10,7 @@ gml_Object_UberCont_Create_0:
       entrances = ds_map_create();
       savename = "minit_ap.sav";
       entranceRandomized = "unknown";
+  - type: append
+    code: |-
+      proxy_client = network_create_socket(network_socket_ws);
+      socket_id = network_connect_raw_async(proxy_client, "localhost", 11311);
