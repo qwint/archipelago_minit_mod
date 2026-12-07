@@ -32,7 +32,7 @@ gml_Object_BossPart2_Collision_Player:
     code: KnockbackLink(point_direction(other.x, other.y, x, y), 5);
 gml_Object_BossPart3_Collision_Player:
   - type: findappend
-    find: motion_add(point_direction(other.x, other.y, x, y), 5);
+    find: other.hurt = 60;
     code: KnockbackLink(point_direction(other.x, other.y, x, y), 5);
 gml_Object_BossPartOLD_Collision_Player:
   - type: findappend
@@ -68,11 +68,7 @@ gml_Object_Snake_Collision_Player:
     code: KnockbackLink(point_direction(other.x, other.y, x, y), 5);
 gml_Object_Tentacle_Collision_Player:
   - type: findappend
-    find: motion_add(point_direction(other.x, other.y, x, y), 5);
-    code: KnockbackLink(point_direction(other.x, other.y, x, y), 5);
-gml_Object_DisplayTentacle_Collision_Player:
-  - type: findappend
-    find: motion_add(point_direction(other.x, other.y, x, y), 5);
+    find: other.hurt = 60;
     code: KnockbackLink(point_direction(other.x, other.y, x, y), 5);
 gml_Object_OasisBoss_Collision_Player:
   - type: findappend
@@ -110,6 +106,10 @@ gml_Object_Part1Stab_Collision_Player:
     find: motion_add(other.image_angle, 5);
     code: KnockbackLink(other.image_angle, 5);
 gml_Object_Part2Stab_Collision_Player:
+  - type: findappend
+    find: motion_add(other.image_angle, 5);
+    code: KnockbackLink(other.image_angle, 5);
+gml_Object_BanditSword_Collision_Player:
   - type: findappend
     find: motion_add(other.image_angle, 5);
     code: KnockbackLink(other.image_angle, 5);
